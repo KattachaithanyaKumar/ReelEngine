@@ -1,0 +1,35 @@
+{
+  "name": "shorts-video-poc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion POC: generate notebook-style YouTube Shorts / Instagram Reels (1080x1920) from code",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "new": "node scripts/new-video.mjs",
+    "narration": "node scripts/narration.mjs",
+    "render": "remotion render",
+    "still": "remotion still",
+    "typecheck": "tsc --noEmit",
+    "stills": "node scripts/stills.mjs",
+    "engine:status": "node scripts/engine.mjs status",
+    "engine:reset": "node scripts/engine.mjs reset",
+    "engine:undo": "node scripts/engine.mjs undo",
+    "engine:snapshot": "node scripts/engine.mjs snapshot"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/paths": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "typescript": "^7.0.2"
+  }
+}

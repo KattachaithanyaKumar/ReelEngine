@@ -1,0 +1,28 @@
+# two-sum — "Two Sum in one pass"
+# One [scene: <id>] block per scene; ids must match src/videos/two-sum/index.tsx.
+# Lines starting with # are ignored. Pace assumed: ~2.6 words/second.
+# Check timing:  npm run narration -- two-sum
+
+[scene: hook]
+Two Sum looks easy. But one simple trick takes it from slow to instant.
+
+[scene: problem]
+Given an array of numbers and a target, return the two indices that add up to the target. Here, two plus seven equals nine.
+
+[scene: brute]
+The obvious way checks every pair with two loops. That works, but it's O of n squared.
+
+[scene: idea]
+Instead, walk the array once. For each number, ask: have I already seen its complement?
+
+[scene: walkthrough]
+Two needs seven. Not seen yet, so store two. Seven needs two. We've seen it at index zero. Done!
+
+[scene: code]
+In code, it's a single loop and a hash map. Compute the complement, check the map, otherwise store the current number and its index.
+
+[scene: compare]
+For ten thousand numbers, that's ten thousand steps instead of fifty million.
+
+[scene: outro]
+Save this for your next interview, and follow for more.

@@ -1,0 +1,12 @@
+# __ID__ — "__TITLE__"
+# One [scene: <id>] block per scene; ids must match index.tsx. Lines starting with # are ignored.
+# Pace assumed: ~2.6 words/second. Check timing:  npm run narration -- __ID__
+
+[scene: hook]
+Write the hook here. One punchy sentence that makes people stay.
+
+[scene: main]
+Write the explanation here.
+
+[scene: outro]
+Save this, and follow for more.

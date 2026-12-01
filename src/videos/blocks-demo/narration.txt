@@ -1,0 +1,11 @@
+# blocks-demo — short reel showing the remaining building blocks (flow diagram, steps, memory layout).
+# Lines starting with # are ignored. Pace assumed: ~2.6 words/second.
+
+[scene: flow]
+When you open a website, your browser sends a request to the server, which asks the database, and sends the page back.
+
+[scene: memory]
+An array lives in one block of memory. Each index is just an offset from the base address.
+
+[scene: steps]
+So remember three things. Arrays are contiguous. Indexing is instant. And inserting in the middle is slow.
